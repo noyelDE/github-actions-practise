@@ -14,6 +14,7 @@ on:
 
 jobs: 
 # 1st job (give indentation)
+  # say-hello is the job name
   say-hello:
   # creates an Ephermal(short time) Container with ubuntu running
     runs-on: ubuntu-latest
