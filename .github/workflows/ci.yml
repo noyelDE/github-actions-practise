@@ -31,7 +31,7 @@ jobs:
           eslint: true
           prettier: true 
           
- build-and-push:
+  build-and-push:
    needs: [code-lint]
    runs-on: ubuntu-latest 
    steps:
